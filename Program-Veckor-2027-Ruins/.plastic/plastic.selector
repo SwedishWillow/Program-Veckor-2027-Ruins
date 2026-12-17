@@ -1,0 +1,4 @@
+repository "Program-Veckor-2027-Ruins/Program-Veckor-2027-Ruins@5774137734912@cloud"
+  path "/"
+    br "/main"
+    co "/main"
